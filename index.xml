@@ -6,8 +6,16 @@
     <description>Recent content on Ervinas Dambrauskas – Debesų kompiuterija</description>
     <generator>Hugo</generator>
     <language>lt-LT</language>
-    <lastBuildDate>Fri, 27 Nov 2026 03:24:30 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0200</lastBuildDate>
     <atom:link href="https://ErvinasDamb.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Apie mane</title>
+      <link>https://ErvinasDamb.github.io/apie/</link>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0200</pubDate>
+      <guid>https://ErvinasDamb.github.io/apie/</guid>
+      <description>&lt;p&gt;Esu VILNIUS TECH Fundamentinių mokslų fakulteto studentas, studijuojantis debesų kompiuterijos dalyką.
+Šis puslapis sukurtas kaip savarankiška laboratorinio darbo „Hugo ir git“ užduotis, keičiant tinklalapio meniu struktūrą.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Įrašas su paveikslėliu ir kodo citata</title>
       <link>https://ErvinasDamb.github.io/posts/irasas-su-paveiksleliu/</link>
