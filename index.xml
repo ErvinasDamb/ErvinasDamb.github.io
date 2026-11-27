@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Ervinas Dambrauskas – Debesų kompiuterija</title>
+    <link>https://ErvinasDamb.github.io/</link>
+    <description>Recent content on Ervinas Dambrauskas – Debesų kompiuterija</description>
+    <generator>Hugo</generator>
+    <language>lt-LT</language>
+    <lastBuildDate>Fri, 27 Nov 2026 03:24:30 +0200</lastBuildDate>
+    <atom:link href="https://ErvinasDamb.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Pirmas įrašas</title>
+      <link>https://ErvinasDamb.github.io/posts/pirmas-irasas/</link>
+      <pubDate>Fri, 27 Nov 2026 03:24:30 +0200</pubDate>
+      <guid>https://ErvinasDamb.github.io/posts/pirmas-irasas/</guid>
+      <description>&lt;p&gt;Tai pirmasis šio tinklaraščio įrašas, sukurtas atliekant laboratorinį darbą „Hugo ir git“.
+Tinklalapis sugeneruotas statinių tinklalapių generatoriumi Hugo, naudojant PaperMod temą.
+Svetainės šaltinis saugomas atskiroje git saugykloje, o sugeneruoti failai viešinami per GitHub Pages.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
